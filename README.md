@@ -19,13 +19,11 @@ The goal of this project is to analyze sales data and provide actionable insight
 * Evaluating the relationship between discounts and profitability
 * Analyzing sales trends across regions and product categories
 
-
 ## 📂 Dataset
 
 * **Source:** Superstore Sales Dataset
 * **Key Features:** Orders, Customers, Sales, Profit, Discount, Region, Category
-
-
+  
 ## ⚙️ Workflow
 
 1. Data Cleaning and preprocessing
@@ -34,21 +32,24 @@ The goal of this project is to analyze sales data and provide actionable insight
 4. Business Performance Analysis
 5. Interactive Dashboard Development (Power BI)
 
-
 ## 📊 Key Insights (Business-Focused)
 
 * A small percentage of customers contributes a major share of total revenue (**high-value segment**)
 * Higher discounts significantly reduce profit margins, especially in certain product categories
 * Some regions generate strong sales but underperform in profitability → indicates inefficient pricing or cost structure
 * Repeat customers show higher long-term value compared to one-time buyers
-  
 
+ ## 💡 Recommendations
+- Focus marketing efforts on high-value customer segments
+- Reduce excessive discounting to improve margins
+- Re-evaluate pricing strategy in low-profit regions
+- Encourage repeat purchases through loyalty programs
+  
 ## 📈 Business Impact
 
 * Helps businesses target high-value customers → **increase revenue efficiency**
 * Supports optimizing discount strategies → **improve profit margins**
 * Identifies underperforming regions/categories → **better strategic decisions**
-
 
 ## 🛠️ Tech Stack
 
@@ -56,7 +57,6 @@ The goal of this project is to analyze sales data and provide actionable insight
 * Data Visualization (Matplotlib, Seaborn)
 * Power BI
 * Jupyter Notebook
-
 
 ## 📁 Project Structure
 
